@@ -62,15 +62,6 @@
 
 ---
 
-## 🎯 Current Focus
-
-- Strengthening Data Structures and Algorithms
-- Building full-stack applications
-- Exploring AI-powered applications
-- Improving problem-solving skills
-
----
-
 <div align="center">
 
 ### ⚔️ *"Arise. Adapt. Overcome."*
