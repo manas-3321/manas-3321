@@ -58,8 +58,6 @@
 
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=manas-3321&theme=midnight-purple&hide_border=true" />
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manas-3321&layout=compact&theme=midnight-purple&hide_border=true" />
-
 </div>
 
 ---
