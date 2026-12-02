@@ -1,36 +1,10 @@
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6A0DAD&height=200&section=header&text=MANAS%20KUMAR&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20CSE%20DS%20Student%20%7C%20Creator&descAlignY=55&descSize=16" width="100%" />
-
-<p>
-  <a href="https://x.com/greyhat_py">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="https://github.com/manas-3321">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.youtube.com/@pr4tikverse">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/crashoutmanas_/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="mailto:manas.mr.26@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-</div>
-
----
 
 ## 👨‍💻 About Me
 
 - 🎓 CSE Data Science student at **ABES Engineering College**
 - 💻 Interested in software development, problem-solving and building useful applications
 - ⚡ Exploring AI integration and full-stack development
-- 🎬 Video editor and content creator at **pr4tikverse**
 - 🌱 Currently learning, building and improving every day
 
 ---
