@@ -35,14 +35,6 @@
 
 ---
 
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,js,html,css,react,nodejs,express,git,github,vscode&theme=dark" />
-</p>
-
----
-
 ## 🚀 Featured Projects
 
 - **[HabitTwin](https://habittwin-frontend-78oq.vercel.app/)** — AI-powered habit and productivity tracker using Gemini API.
