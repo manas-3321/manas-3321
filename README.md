@@ -1,6 +1,6 @@
 <!-- neon terminal / cyberpunk profile -->
 
-<div align="center>
+<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=ACCESS+GRANTED...;manas%40github%3A~%24+whoami;CSE+%7C+DATA+SCIENCE+%7C+BUILDER;Turning+ideas+into+working+systems." alt="Typing SVG" />
 
