@@ -30,6 +30,7 @@
 ### `$ ls ~/projects`
 
 - **[HabitTwin](https://github.com/manas-3321/HabitTwin)** — a habit simulation project that explores how everyday choices shape future outcomes.
+- **[The System](https://github.com/manas-3321/thesystem)** — a personal project.
 
 ### `$ exit`
 
