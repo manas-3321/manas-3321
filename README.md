@@ -19,39 +19,6 @@ motto   : Learn → Build → Break → Improve
 status  : [ONLINE] compiling coffee into code
 ```
 
----
-
-## $ ./featured --best
-
-```
-┌──────────────────────────────────────────────┐
-│  ULTRON                                      │
-│  desktop AI assistant                        │
-│  cinematic holographic HUD interface         │
-│                                              │
-│  > voice-first, always on your desktop       │
-│  > sci-fi HUD that feels alive               │
-│  > built to learn, break, and improve        │
-│                                              │
-│  status: [ IN DEVELOPMENT ]                  │
-└──────────────────────────────────────────────┘
-```
-
-**[→ view repo](https://github.com/manas-3321/ULTRON)**
-
----
-
-## $ tail -f ~/now.log
-
-```
-[+] building   : ULTRON
-[+] learning   : full stack dev, security, AI
-[+] breaking   : things, on purpose
-[+] shipping   : soon™
-```
-
----
-
 ## $ ls ~/stack
 
 ```
@@ -65,7 +32,6 @@ tools     : Git  GitHub  VS Code  Linux
 ## $ ls ~/projects
 
 ```
-ULTRON     desktop AI assistant, holographic HUD
 ShieldFi   public Wi-Fi security audit tool (evil twin detection)
 SnapDose   AI medication reminder from prescription images
 ParkEase   peer-to-peer smart parking marketplace
