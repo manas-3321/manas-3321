@@ -1,39 +1,82 @@
-<!-- minimal terminal-inspired profile -->
+```
+ __  __    _    _   _    _    ____
+|  \/  |  / \  | \ | |  / \  / ___|
+| |\/| | / _ \ |  \| | / _ \ \___ \
+| |  | |/ ___ \| |\  |/ ___ \ ___) |
+|_|  |_/_/   \_\_| \_/_/   \_\____/
+        [ k u m a r  //  d e v ]
+```
 
-<h1 align="left"><code>manas@github:~$ whoami</code></h1>
+# manas@kumar:~$ whoami
 
-<p>
-  CSE Data Science student. I like understanding how things work, building small projects, and learning by breaking things (then fixing them).
-</p>
+```
+$ cat identity.txt
+name    : Manas Kumar
+alias   : manas-3321
+role    : CSE Data Science student / developer
+focus   : code • AI • web • security
+motto   : Learn → Build → Break → Improve
+status  : [ONLINE] compiling coffee into code
+```
 
-<pre>
-┌─[ system ]
-│ user     : manas
-│ focus    : software • data • problem solving
-│ status   : learning / building
-└─[ end ]
-</pre>
+---
 
-### `$ ls ~/toolkit`
+## $ ./featured --best
 
-- C++
-- JavaScript
-- HTML / CSS
-- Git & GitHub
+```
+┌──────────────────────────────────────────────┐
+│  ULTRON                                      │
+│  desktop AI assistant                        │
+│  cinematic holographic HUD interface         │
+│                                              │
+│  > voice-first, always on your desktop       │
+│  > sci-fi HUD that feels alive               │
+│  > built to learn, break, and improve        │
+│                                              │
+│  status: [ IN DEVELOPMENT ]                  │
+└──────────────────────────────────────────────┘
+```
 
-### `$ cat /var/log/current-work`
+**[→ view repo](https://github.com/manas-3321/ULTRON)**
 
-- Exploring web development and data science.
-- Improving my problem-solving and programming fundamentals.
-- Building projects that solve practical problems.
+---
 
-### `$ ls ~/projects`
+## $ tail -f ~/now.log
 
-- **[HabitTwin](https://github.com/manas-3321/HabitTwin)** — a habit simulation project that explores how everyday choices shape future outcomes.
-- **[The System](https://github.com/manas-3321/thesystem)** — a personal project.
+```
+[+] building   : ULTRON
+[+] learning   : full stack dev, security, AI
+[+] breaking   : things, on purpose
+[+] shipping   : soon™
+```
 
-### `$ exit`
+---
 
-Still learning. Still building. No shortcuts.
+## $ ls ~/stack
 
-<sub><code>/* stay curious; keep shipping. */</code></sub>
+```
+languages : C++  Python  JavaScript  HTML  CSS
+frontend  : React
+tools     : Git  GitHub  VS Code  Linux
+```
+
+---
+
+## $ ls ~/projects
+
+```
+ULTRON     desktop AI assistant, holographic HUD
+ShieldFi   public Wi-Fi security audit tool (evil twin detection)
+SnapDose   AI medication reminder from prescription images
+ParkEase   peer-to-peer smart parking marketplace
+```
+
+---
+
+## $ ping manas
+
+[GitHub](https://github.com/manas-3321) · [LinkedIn](https://www.linkedin.com/in/manas-kumar-028a05359/)
+
+```
+$ echo "Build things that matter."
+```
